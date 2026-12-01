@@ -18,6 +18,8 @@ Substantial content belongs in a dedicated view rather than repeated complete ed
 
 ## Context, history and unsaved work
 
+**Critical event status notices must appear before routine event information.** Product Owner-approved for NOTIFY-EVENT-CANCEL-001-FINAL (2026-12-01): place the existing red Event Cancelled notice and authorised public cancellation reason before the main Event banner, after navigation/workspace controls. It must be the first substantive Event content, especially on mobile. Keep the banner's CANCELLED status, render the notice once, wrap long reasons, and retain existing permissions and optional-reason handling. Do not add sticky behaviour, a modal or dismissal controls. This scoped correction does not authorise a wider notice-placement audit.
+
 Build return destinations from the actual authorised event/team/session and a small allowlist of origin states. Never trust arbitrary return URLs or substitute an unrelated team from query parameters. Use football-specific labels: View Tactical Plan, View Activity, Edit Match Copy, Back to Match Event, Back to Training Event and Back to Session Plan.
 
 Retain relevant workspace, filters, activity selection, order and scroll position where feasible. Browser Back must behave predictably. Dialog Back/Close/Escape returns focus to the activating control and leaves the original form intact. Re-fetch protected content rather than keeping a private viewer cache. Direct links must retain canonical contextual returns.
