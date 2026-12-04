@@ -1,5 +1,9 @@
 # Club OS MVP to Production Release Strategy
 
+## Accelerated Batch 004 closure checkpoint — 4 December 2026
+
+Batch 004 is Academy accepted and closed. See the [Batch 004 closure handover](DEVELOPMENT_HANDOVER_2026-12-04-BATCH-004-CLOSURE.md) and the [living backlog](CLUB_OS_DEVELOPMENT_BACKLOG.md) for the verified checkpoint, retained obligations and Finance planning gate.
+
 ## Development continuity checkpoint — 4 December 2026
 
 Use the [current development handover](DEVELOPMENT_HANDOVER_2026-12-04.md) for the verified Player Development Academy artifact and pushed branch heads. Preserve the distinct integrated pilot, Academy MVP and unrestricted commercial gates.

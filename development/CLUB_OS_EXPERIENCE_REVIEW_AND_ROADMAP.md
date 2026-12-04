@@ -1,5 +1,9 @@
 # IEXEL Club OS Experience Review and Roadmap
 
+## Accelerated Batch 004 closure checkpoint — 4 December 2026
+
+Batch 004 is Academy accepted and closed. See the [Batch 004 closure handover](DEVELOPMENT_HANDOVER_2026-12-04-BATCH-004-CLOSURE.md) and the [living backlog](CLUB_OS_DEVELOPMENT_BACKLOG.md) for the verified checkpoint, retained obligations and Finance planning gate.
+
 ## Development continuity checkpoint — 4 December 2026
 
 Player Development is Academy accepted, with PL-026 and PL-027 implemented and locally validated under that programme. Batch 004 covers youth Player and Guardian creation and canonical Person duplicate prevention. Approved PEOPLE-001 scope supports one or multiple Guardians in the same Add Person submission and reuses Confirmed Adult during inline creation. Retain the independent audit and wider release gates. [Current handover](DEVELOPMENT_HANDOVER_2026-12-04.md)

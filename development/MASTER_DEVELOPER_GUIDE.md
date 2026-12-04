@@ -13,6 +13,10 @@ This document remains the authoritative source for Club OS architecture.
 
 # Master Developer Guide
 
+## Accelerated Batch 004 closure checkpoint — 4 December 2026
+
+Batch 004 is Academy accepted and closed. See the [Batch 004 closure handover](DEVELOPMENT_HANDOVER_2026-12-04-BATCH-004-CLOSURE.md) and the [living backlog](CLUB_OS_DEVELOPMENT_BACKLOG.md) for the verified checkpoint, retained obligations and Finance planning gate.
+
 ## Development continuity checkpoint — 4 December 2026
 
 Use the dated [development handover](DEVELOPMENT_HANDOVER_2026-12-04.md) for active branch and package identities, readiness and approved next scope. Player Development is Academy accepted and its application and documentation closure commits are pushed. The Engineering Rules below remain binding.
