@@ -1,5 +1,10 @@
 # Club OS MVP to Production Release Strategy
 
+## Development continuity checkpoint — 4 December 2026
+
+Use the [current development handover](DEVELOPMENT_HANDOVER_2026-12-04.md) for the verified Player Development Academy artifact and pushed branch heads. Preserve the distinct integrated pilot, Academy MVP and unrestricted commercial gates.
+
+
 **Current programme decision: 21 October 2026.** Product Owner approved the two-track strategy below following PLAN02-B03. This records direction and gates; it does not authorise implementation, hosting access, installation, integration enablement or deployment. Individual batch, write, acceptance and Git approvals remain separate.
 
 This document owns the current programme sequence and milestone checklist. The [Master Developer Guide](MASTER_DEVELOPER_GUIDE.md) remains binding for architecture and Engineering Rules. Use [Sprints](../SPRINTS.md) for delivery history and the [Experience Review and Roadmap](CLUB_OS_EXPERIENCE_REVIEW_AND_ROADMAP.md) for issue IDs and experience direction. Their dated historical snapshots remain valid for the builds they describe; older “current”, “open” or “Ready” statements do not supersede this checkpoint.

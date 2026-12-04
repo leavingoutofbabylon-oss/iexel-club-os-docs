@@ -13,6 +13,11 @@ This document remains the authoritative source for Club OS architecture.
 
 # Master Developer Guide
 
+## Development continuity checkpoint — 4 December 2026
+
+Use the dated [development handover](DEVELOPMENT_HANDOVER_2026-12-04.md) for active branch and package identities, readiness and approved next scope. Player Development is Academy accepted and its application and documentation closure commits are pushed. The Engineering Rules below remain binding.
+
+
 <!-- PLAN02-B03-DOC current checkpoint -->
 ## Current programme checkpoint — 21 October 2026
 

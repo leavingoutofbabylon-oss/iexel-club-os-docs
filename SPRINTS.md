@@ -1,5 +1,10 @@
 # IEXEL Club OS Sprint Releases
 
+## Development continuity checkpoint — 4 December 2026
+
+Accelerated Batches 001 and 002 retain their recorded acceptance. Batch 003 implementation is closed and its outstanding integrated outcomes remain in the pilot. Player Development is Academy accepted following five physical checks, and its closure commits are pushed. Batch 004 is the next scoped batch and awaits a separate start instruction. [Current handover](development/DEVELOPMENT_HANDOVER_2026-12-04.md)
+
+
 <!-- PLAN02-B03-DOC current checkpoint -->
 ## Current delivery programme — 21 October 2026
 

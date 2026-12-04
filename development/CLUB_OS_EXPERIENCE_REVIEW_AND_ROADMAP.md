@@ -1,5 +1,10 @@
 # IEXEL Club OS Experience Review and Roadmap
 
+## Development continuity checkpoint — 4 December 2026
+
+Player Development is Academy accepted, with PL-026 and PL-027 implemented and locally validated under that programme. Batch 004 covers youth Player and Guardian creation and canonical Person duplicate prevention. Approved PEOPLE-001 scope supports one or multiple Guardians in the same Add Person submission and reuses Confirmed Adult during inline creation. Retain the independent audit and wider release gates. [Current handover](DEVELOPMENT_HANDOVER_2026-12-04.md)
+
+
 <!-- PLAN02-B03-DOC current checkpoint -->
 ## Current roadmap decision — 21 October 2026
 
