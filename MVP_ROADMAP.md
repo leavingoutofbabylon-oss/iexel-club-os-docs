@@ -1,5 +1,14 @@
 # IEXEL Club OS MVP v1.0
 
+## Academy MVP checkpoint — 6 December 2026
+
+Batch 005D Your Finance is Academy accepted. The Product Architect accepted all 16 requirements and the Product Owner confirmed 21/21 focused physical checks. See the [closure handover](development/DEVELOPMENT_HANDOVER_2026-12-06-BATCH-005D-YOUR-FINANCE-CLOSURE.md). Wider Batch 005 remains open. Batch 005E Shared Family Finance awaits a separate brief and access-policy approval.
+
+- [ ] `TM-001` Training Member experience completion. Proposed Batch 006.
+- [ ] `TM-002` Training Member North Star presentation. Proposed Batch 007.
+
+The [Development Backlog](development/CLUB_OS_DEVELOPMENT_BACKLOG.md) carries the exact scope. All 13 integrated physical cases remain open. Automated Academy billing is paused and production deployment requires separate authorisation.
+
 The MVP goal is a stable Club OS that supports the club's routine football and administrative work without fragmented systems.
 
 ---

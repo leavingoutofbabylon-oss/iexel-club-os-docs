@@ -22,6 +22,9 @@ All portal routes are prefixed `/club-os/`. Routes are registered as WordPress r
 | `^club-os/([^/]+)/?$` | Portal section (generic) | Section-specific role, family, Team or audience boundary |
 | `^club-os/coach/?$` | Coach experience | Active Coach role |
 | `^club-os/treasurer/?$` | Treasurer dashboard | Linked Treasurer Person role plus `iexel_view_finance` |
+| `^club-os/your-finance/?$` | Your Finance and authenticated reminder landing | Canonically linked active adult on standalone WordPress. Private, non-cacheable, exact personal debtor only. The active Parent workspace resolves to Family Finance. |
+| `^club-os/training-member/?$` | Limited Training Member entry to Your Finance | Canonically linked adult with an active current Training Membership, or a past Training Membership and owned member-visible invoice history. |
+| `^club-os/parent/invoices/([0-9]+)/?$` | Existing member invoice detail and payment return | Fresh account and exact recorded debtor. Uses the active workspace for navigation and return framing. |
 | `^club-os/finance/(invoices(?:/(?:new|bulk))?|payments|outstanding|billing-schedules|fee-rules|discount-policies|billing-runs|reports)?/?$` | Treasurer Finance workspace | Treasurer entitlement plus granular Finance capability |
 | `^club-os/teams/([0-9]+)/?$` | Team workspace | `can_view_team`; mutations require `can_manage_team` |
 | `^club-os/teams/([0-9]+)/players/([0-9]+)/statistics/?$` | Player statistics | Team management plus stored Player-Team relationship |

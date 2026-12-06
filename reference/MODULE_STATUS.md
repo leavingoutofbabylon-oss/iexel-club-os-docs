@@ -40,6 +40,7 @@
 | Football Statistics | **MVP Complete** | Player and team statistics derived from incidents. Eligibility policy operational |
 | Player Registrations | **MVP Complete** | Administrator and family registration workflows operational |
 | Finance | **MVP Complete** | Invoices, payments, billing schedules, fee rules, discount policies, billing runs operational. Export not yet implemented |
+| Your Finance | **Academy accepted · Batch 005D** | Product Architect accepted 16/16 requirements and the Product Owner confirmed 21/21 focused physical checks. Canonical adult debtor access and eligible former Training Member history are complete. Training Member workspace expansion and North Star presentation are separate outstanding MVP requirements. |
 | Communications | **MVP Complete** | Email sending, scheduling, templates, delivery audit operational. `iexel_manage_communications` capability inconsistency present |
 | Member Portal | **MVP Complete** | All five experience roles operational. Profile switching operational |
 | Executive Dashboard | **MVP Complete** | All widgets and alerts operational. 60-second cache |
