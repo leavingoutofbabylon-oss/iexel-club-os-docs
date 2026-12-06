@@ -537,15 +537,23 @@ Established to guarantee safe, zero-disruption live releases for Club OS:
 
 ### Commercial Product Architecture & Package Boundaries
 
+**Commercial deployment boundary, 6 December 2026.** The official product name is **Your Club OS**. Club OS remains an established engineering and historical shorthand. IEXEL FC is the independent flagship customer, with its first production installation at `iexelfc.co.uk`. Academy is the hosted testing installation.
+
+Each customer uses its own standalone single-site WordPress installation, hosting environment, user accounts and operational database. The club owns and controls its information. This supports data sovereignty, independent club administration and integration with compatible club websites while reducing central hosting and operational overhead. WordPress Multisite and shared cross-club operational identity are outside the supported MVP. Earlier Multisite fixtures were defensive security tests. Any future support requires separate architectural approval.
+
 Established to clarify the modular product offerings and licensing tiers:
 
 - **Core Operating System (Plugin):** The WordPress Club OS plugin (`iexel-club-os`) is the standalone, full-featured operating system providing all operational, financial, safeguarding, and team management capabilities.
 - **Plugin-Only Deployment:** Member clubs with an existing compatible WordPress website install and run the plugin within their existing website environment.
 - **Optional Premium Club OS Website Theme:** Clubs lacking a modern web presence can purchase the optional premium Club OS website theme alongside the plugin. The theme provides a cohesive public club presence and integrated member portal framing.
-- **Universal Mobile App Inclusion:** The future Club OS mobile application is **included with every active Club OS licence**, regardless of whether the club deploys the standalone plugin or purchases the optional website theme. Mobile app access is a universal licence entitlement, not a theme-dependent upsell.
-- **Scope Boundary:** Both the premium website theme and the native mobile app are classified as Post-MVP initiatives. The initial IEXEL FC deployment operates entirely on the core plugin within the approved mobile-responsive web portal.
+- **Member application:** Every active licence includes the member application. The existing installable mobile and desktop PWA is the MVP application. The future Apple App Store and Google Play application is Post-MVP. Both are available independently of the optional website theme.
+- **Scope Boundary:** Both the premium website theme and the native mobile app are classified as Post-MVP initiatives. The initial IEXEL FC deployment uses the core plugin and its installable PWA.
 
 ### Post-MVP Commercial Licensing Architecture & Club OS Control Centre
+
+**Member application discovery and account switching (Post-MVP).** Members would download the universal Your Club OS application and find a club using a unique commercial club discovery identifier, preferably without entering a URL. Discovery resolves the club's verified domain. The commercial identifier identifies the club installation and is distinct from the existing member-level Club ID. Authentication takes place against the selected club's own installation. The planned Control Centre may facilitate discovery and licensing.
+
+Members, particularly Parents and Guardians, may need to remember and switch between separately authenticated club connections. Each club retains independent authentication, permissions, safeguarding, financial ownership and operational data. The Control Centre scope excludes shared member accounts and central operational member records. Discovery and switching add no MVP release gate.
 
 Established to govern commercial customer lifecycle management, subscription compliance, and technical support:
 

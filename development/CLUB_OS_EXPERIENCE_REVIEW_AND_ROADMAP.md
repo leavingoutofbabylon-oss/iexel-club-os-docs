@@ -12,6 +12,10 @@ Player Development is Academy accepted, with PL-026 and PL-027 implemented and l
 <!-- PLAN02-B03-DOC current checkpoint -->
 ## Current roadmap decision — 21 October 2026
 
+
+**Deployment boundary confirmed 6 December 2026.** Your Club OS supports independent single-site WordPress installations for the MVP. The flagship production customer is IEXEL FC at `iexelfc.co.uk`. Academy is hosted testing. Each club owns its hosting and operational data. The existing installable PWA serves desktop and mobile for MVP. The optional website theme, the Apple App Store and Google Play application, club discovery and multi-club account switching remain Post-MVP. Record branding consistency within existing release polish.
+
+
 **The Product Owner approved coordinated Product Development and Release Engineering tracks.** The current programme is recorded in [Club OS MVP to Production Release Strategy](CLUB_OS_MVP_TO_PRODUCTION_RELEASE_STRATEGY.md). This checkpoint supersedes older “current” status and sequencing below while preserving issue IDs, original acceptance evidence, workspace scores and scope history. Historical scores are not current-release certification.
 
 Current accepted/pushed plugin baseline: `integration/mvp-rc-01` at `5c911e89a67ae75afecce5e6d62a226bde7731e2`. B01 Configuration/Brand Studio/Season/age/contact integrity, transaction compatibility, Fundraising lifecycle and trusted recovery documentation are accepted; B02 child/self wording and bounded Coach availability are accepted. Do not keep `SET-001`, `ADM-005`, `PRN-001` or `CCH-001` open as missing implementation. `CP-GOV-BOOT` procedure acceptance retains its separate fresh-bootstrap/disaster-recovery evidence gate.

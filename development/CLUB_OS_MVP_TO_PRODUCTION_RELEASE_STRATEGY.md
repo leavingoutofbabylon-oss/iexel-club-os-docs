@@ -1,5 +1,13 @@
 # Club OS MVP to Production Release Strategy
 
+
+## Supported MVP deployment boundary — 6 December 2026
+
+Your Club OS is a standalone WordPress plugin for each club's independent single-site WordPress installation. Each club has its own hosting, accounts and operational database. IEXEL FC at `iexelfc.co.uk` is the flagship production customer. Academy is a separate hosted testing installation. Confirm the installation model during release preflight. Defensive WordPress Multisite fixtures establish security evidence only. Shared network activation and cross-club identity are outside the supported MVP. Production release still requires explicit authorisation.
+
+The installable desktop and mobile PWA is the MVP member application. The optional theme, store-distributed application, club discovery and separately authenticated multi-club switching are Post-MVP. The theme is optional for the plugin and member application.
+
+
 ## Accelerated Batch 004 closure checkpoint — 4 December 2026
 
 Batch 004 is Academy accepted and closed. See the [Batch 004 closure handover](DEVELOPMENT_HANDOVER_2026-12-04-BATCH-004-CLOSURE.md) and the [living backlog](CLUB_OS_DEVELOPMENT_BACKLOG.md) for the verified checkpoint, retained obligations and Finance planning gate.
