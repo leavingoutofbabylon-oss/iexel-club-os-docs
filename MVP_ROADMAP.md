@@ -11,13 +11,14 @@ Batch 005E Shared Family Finance is functionally complete and installed on Acade
 
 Batch 005F Membership Billing Assurance is functionally complete and Academy accepted, with **28/28** targeted physical checks. No further significant Finance feature work is required before MVP. [005F closure](development/DEVELOPMENT_HANDOVER_2026-12-07-BATCH-005F-CLOSURE.md)
 
-- [ ] **AGE-ELIG-001 · High · Mandatory pre-MVP.** Next controlled correction. Align competitive age eligibility across direct assignment and Training Only to Match Player transition.
+- [x] **AGE-ELIG-001.** Functionally closed and Academy accepted, with **18/18** focused checks. Batch 008 retains the read-only historical eligibility assessment. [Closure handover](development/DEVELOPMENT_HANDOVER_2026-12-07-AGE-ELIG-001-CLOSURE.md)
+- [ ] **PLAYER-DEVELOPMENT-CONTENT-CORRECTIONS-001.** Next controlled checkpoint for the remaining essential Player Development corrections from the approved audit register.
 - [ ] **Batch 006.** Focused physical Web Push assurance for both transition directions and new entrants into both membership types.
-- [ ] **Batch 007.** Essential VIS-ADD-001 to VIS-ADD-004 corrections with Antigravity WP-03/WP-04.
+- [ ] **Batch 007.** Essential VIS-ADD-001 through VIS-ADD-005. Coordinate the Finance findings with Antigravity WP-03/WP-04 and the Target Team select with shared form-control corrections.
 
 MEDIA-001 Match Media Lite is a conditional proposal for discovery and separate approval. Full Finance and Accounting, including Grants & Funding, remains the approved post-MVP priority. [Commercial strategy addendum](development/YOUR_CLUB_OS_COMMERCIAL_VISION_AND_GROWTH_STRATEGY_FINANCE_ADDENDUM_2026-12-06.md)
 
-Batch 008 retains provider lifecycle, security, safeguarding, commercial media and production release gates. All 13 wider integrated physical cases and physical Web Push assurance remain open. December billing remains intact. The next scheduled generation is 1 January 2027. Automated Academy billing stays paused. [Development Backlog](development/CLUB_OS_DEVELOPMENT_BACKLOG.md)
+Batch 008 retains provider lifecycle, security, safeguarding, read-only historical eligibility assessment, commercial media and production release gates. All 13 wider integrated physical cases and physical Web Push assurance remain open. December billing remains intact. The next scheduled generation is 1 January 2027. Automated Academy billing stays paused. [Development Backlog](development/CLUB_OS_DEVELOPMENT_BACKLOG.md)
 
 The MVP goal is a stable Club OS that supports the club's routine football and administrative work without fragmented systems.
 

@@ -24,6 +24,14 @@ The Registrations module manages the player registration workflow for both admin
 
 ---
 
+## Registered Training Only to Match Player progression
+
+A Registered current-Season record is a prerequisite for progression. Competitive eligibility is a separate check. `TrainingMatchPlayerTransitionService` derives the permitted targets from the canonical Person DOB and the active Season using `GrassrootsCompetitiveAgePolicy::eligible_competitive_groups_for_person()`, as used by direct Team Assignment. The Training Membership group continues to describe training participation.
+
+The same calculation runs over the locked Person, Season and target Team Season before ending Training Only or creating a competitive assignment. The repository still enforces competitive age eligibility and Registered status at the write boundary. A failure leaves participation, Registration and Finance untouched. Existing successful transitions keep their 005F Treasurer review. [AGE-ELIG-001 implementation handover](../development/DEVELOPMENT_HANDOVER_2026-12-07-AGE-ELIG-001.md)
+
+AGE-ELIG-001 is functionally closed. The Product Owner accepted 18/18 physical Academy checks. Historical eligibility assessment stays read-only in Batch 008 and the original Academy impact remains unverified. [Closure handover](../development/DEVELOPMENT_HANDOVER_2026-12-07-AGE-ELIG-001-CLOSURE.md)
+
 ## Domain Entities
 
 | Entity | Class | Table |

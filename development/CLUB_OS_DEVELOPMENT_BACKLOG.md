@@ -2,7 +2,7 @@
 
 > **Document Role:** Single authoritative living development register reconciling all repository documentation, handovers, Git history, codebase evidence, Product Owner requirements, deferred post-MVP commitments, technical debt, and release gates.
 > **Created:** 2026-11-25 (`DEVELOPMENT-BACKLOG-001`)
-> **Last Updated:** 2026-12-07 (Batch 005F Academy acceptance and functional closure.)
+> **Last Updated:** 2026-12-07 (AGE-ELIG-001 Academy acceptance and functional closure.)
 > **Scope:** Academy MVP Completion → Public Commercial Release → Post-MVP Roadmap
 > **Product Philosophy:** *Minimal Administration. Maximum Engagement.* (Binding product and engineering principle — `PRODUCT-PRINCIPLE-001`)
 > **Standing Release Acceptance Rule:** Verify Web Push notification subscription persistence (Notifications remain **On**) after **every** Academy WordPress plugin ZIP replacement (`Replace current with uploaded`).
@@ -23,7 +23,7 @@
 
 **FOOTBALL-QUIZ-001** is independent ChatGPT content preparation, separate from Football Intelligence. Target 250 MVP questions in five batches of 50, with 150 as fallback. Maintain categories, difficulty, validation and sources, and master CSV/JSON. Expected outputs are FOOTBALL-QUIZ-001-HANDOVER.md and IEXEL-CLUB-OS-FOOTBALL-QUIZ-MVP-CONTENT.zip. The proposed longer term is about 1,000 questions, ten categories, ten-question sessions, balanced difficulty, random question and answer order, unseen-question priority, scores and replay. MVP leaderboard, rewards and gamification expansion lack approval. Content delivery is unverified and integration needs separate approval. Preparation adds no MVP gate.
 
-**Sequence.** Batch 005E Shared Family Finance and Batch 005F Membership Billing Assurance are functionally complete and Academy accepted. AGE-ELIG-001 is the next controlled correction and a mandatory pre-MVP blocker. Batch 006 owns focused physical Web Push assurance and retains the established notifications, account and Training Member scope. PL-026 and PL-027 remain delivered through Player Development. Batch 007 carries the approved visual and mobile programme, including VIS-ADD-001 through VIS-ADD-004. Batch 008 retains provider lifecycle, security, safeguarding and production readiness. All 13 wider integrated cases remain open. Automated Academy billing stays paused. [005F closure handover](DEVELOPMENT_HANDOVER_2026-12-07-BATCH-005F-CLOSURE.md)
+**Sequence.** Batch 005E Shared Family Finance, Batch 005F Membership Billing Assurance and AGE-ELIG-001 competitive age eligibility are functionally complete and Academy accepted. PLAYER-DEVELOPMENT-CONTENT-CORRECTIONS-001 is the next controlled checkpoint for the remaining essential Player Development corrections. Batch 006 retains physical Web Push assurance and its account, notifications and Training Member scope. PL-026 and PL-027 remain delivered. Batch 007 carries the visual and mobile programme, including VIS-ADD-001 through VIS-ADD-005. Batch 008 retains the read-only historical eligibility assessment, provider lifecycle, security, safeguarding and production readiness. All 13 wider integrated cases remain open. Automated Academy billing stays paused. [AGE-ELIG-001 closure](DEVELOPMENT_HANDOVER_2026-12-07-AGE-ELIG-001-CLOSURE.md)
 
 ## 7 December 2026 — Batch 005F acceptance and follow-up
 
@@ -31,9 +31,11 @@ The Product Owner confirmed **28/28** planned targeted physical checks, and the 
 
 ### AGE-ELIG-001 — Canonical Competitive Age Eligibility
 
-**High · Mandatory pre-MVP release blocker · Next controlled correction.** The Product Owner observed a naturally U13 player training in U14. Direct Secretary Person Profile Team Assignment offered U13 and U14. The Training Membership to Match Player transition offered U14 and U15. The transition may be using the Training Membership age group as its eligibility base. Implementation cause remains unverified.
+**Functionally closed · 18/18 physical Academy acceptance · 7 December 2026.** The Product Owner confirmed the matched backup, both ZIP checksums, successful installation and consistent U13/U14 options on desktop and mobile in both routes. U15 is excluded. Cancellation kept Training active. Eligible transitions created one Treasurer review and Priority Alerts worked. Reverse transitions, ordinary assignments and existing membership, team and Finance records were preserved. The Product Architect approved closure. December billing remains intact and 1 January 2027 is next, with automated billing paused.
 
-Reuse the canonical DOB, Season and competitive eligibility policy in both routes. Match the available team options and revalidate the submitted team server-side using the natural age group and existing permitted playing-up rules. Reject manipulated and ineligible targets. Assess existing assignments read-only and preserve the membership transition and Finance review behaviour. Historical assignments and Finance records require separate authority for any changes.
+The exact 005F runtime used the Training Membership group for transition choices and the initial validation. The final assignment validator refused the ineligible synthetic U15 target and the transaction rolled back. The accepted correction uses canonical Person DOB and Season for both selection and the locked pre-write check. The original historical Academy impact remains unverified.
+
+**Batch 008 follow-up.** Retain the prepared read-only historical assessment. It uses the recorded Season, assignment-date evidence and canonical eligibility. Review aggregate results from a separately approved offline copy, with no historical assignment or Finance mutation. The older Prospect offline validator exception and unavailable PHPCS remain documented. The native Prospect regression passed. [AGE-ELIG-001 closure](DEVELOPMENT_HANDOVER_2026-12-07-AGE-ELIG-001-CLOSURE.md)
 
 ### Batch 006 — Membership lifecycle physical Web Push assurance
 
@@ -43,7 +45,7 @@ Verify four scenarios independently: Training Only to Match Player, Match Player
 
 ### Batch 007 — Essential additional visual corrections
 
-Coordinate all four items with Antigravity WP-03/WP-04 and preserve the existing work packages. Reuse the midnight-blue-and-gold design system and shared components. Meet applicable WCAG AA text/control contrast, maintain visible keyboard focus and verify at 1440, 390 and 320 px without changing Finance behaviour.
+Coordinate VIS-ADD-001 through VIS-ADD-004 with Antigravity WP-03/WP-04. Coordinate VIS-ADD-005 with the related shared form-control work and preserve the existing work packages. Reuse the midnight-blue-and-gold design system and shared components. Meet applicable WCAG AA text/control contrast, maintain visible keyboard focus and verify at 1440, 390 and 320 px without changing Finance behaviour.
 
 | Requirement | Confirmed observation and required correction |
 | --- | --- |
@@ -51,6 +53,8 @@ Coordinate all four items with Antigravity WP-03/WP-04 and preserve the existing
 | **VIS-ADD-002 — Invisible textarea boundary** | Membership Reviews → Decline credit adjustment. Give the mandatory reason textarea a visible unfocused boundary, suitable background and text contrast and visible keyboard focus. Reuse premium form styling and retain required-reason validation and decision safeguards. |
 | **VIS-ADD-003 — Unstyled financial evidence links** | Source invoice, existing membership invoice and registration package invoice links use browser-default colours. Give them consistent Club OS link or secondary-action styling, hover and focus, separate headings from actions and keep existing authorised destinations. |
 | **VIS-ADD-004 — Financial evidence hierarchy · P1** | In Calculation and evidence, the registration package link appears immediately beneath the £25 outstanding amount of the membership invoice, creating a confirmed presentation ambiguity that can affect a Treasurer decision. A calculation defect has not been established. Use distinct sections with headings, a subtle divider, compact label–value summaries and consistent View invoice actions. Keep each invoice’s status, total, payments applied and outstanding balance with its own evidence. Limit nested borders, cards and mobile scrolling. Preserve amounts, allocations, ownership, permissions and decision logic. Show unavailable registration payment evidence as unknown. |
+
+**VIS-ADD-005 — Target Team select resting border.** Secretary → Training Members → Move to Match Player → Join Competitive Team. On desktop, Target Team lacks a clearly visible resting border and gains a visible border on focus. The control remains functional and all eligibility checks passed. In Batch 007, add a clearly visible resting border, clear dropdown indicator, consistent padding and rounded corners, visible keyboard focus and consistent desktop/mobile presentation. Reuse established shared form components where appropriate. Coordinate with VIS-ADD-001 through VIS-ADD-004 and the relevant Antigravity form-control work packages. Preserve eligibility and existing interactions.
 
 ## DEVELOPMENT-CONTINUITY-CHECKPOINT-001 — 4 December 2026
 
