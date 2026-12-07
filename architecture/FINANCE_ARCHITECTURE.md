@@ -33,6 +33,14 @@ Use the classification retained when the payment was applied. A part payment red
 
 Show contributor names only after invoice-wide member access or existing operational Finance access has been authorised. Restricted child-attributed views receive no invoice-wide payment history, contributor names or amounts. In authorised operational views, identify the recorded billing contact separately from the payer when the two people differ. Preserve receipt references, allocations and the original audit events. [R4 acceptance and recovery](../development/DEVELOPMENT_HANDOVER_2026-12-07-BATCH-005E-R4.md)
 
+### Membership billing reviews and supplemental drafts — 7 December 2026
+
+Canonical Training Membership and first competitive activation capture prospective join and transition reviews in the existing review ledger. The Secretary sees authorised operational follow-up through the existing Person Profile workflow. The Treasurer sees recommendation, verified supporting facts and decision history. A next-cycle or £0 recommendation stays actionable until a Treasurer records a decision. Registration package, verified payment, football activation and authorised monthly exclusion are separate facts.
+
+Retain existing transition policy options and integer arithmetic. The club can separately allow an uncovered Match Player joining-month draft proposal. When a late Training Only join qualifies, an authorised Treasurer can create a separate current-period draft or defer explicitly. Quote recalculation, version checks and the shared beneficiary and calendar-period duplicate guard apply before a financial decision writes. Use existing authorised Finance adjustment, credit, exclusion or waiver tools for cases that require separate treatment. Existing generated invoices preserve their rate and audit snapshots. A supplemental draft does not move the ordinary billing cursor.
+
+The additive schema records the first competitive assignment reference and its uniqueness guard. There is no historical review backfill. The compatible recovery runtime retains the new schema, captured rows, reads and billing guards while holding membership review decisions and related settings. The [005F release handover](../development/DEVELOPMENT_HANDOVER_2026-12-07-BATCH-005F.md) records recovery and validation. The Product Owner confirmed 28/28 targeted physical checks and the Product Architect approved functional closure. December billing remains intact, with 1 January 2027 next and automated billing paused. Physical Web Push delivery and the wider Batch 008 gates remain open. [005F closure](../development/DEVELOPMENT_HANDOVER_2026-12-07-BATCH-005F-CLOSURE.md)
+
 ## Domain Entities
 
 | Entity | Class | Table |
