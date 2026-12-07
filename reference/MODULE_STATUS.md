@@ -41,6 +41,7 @@
 | Player Registrations | **MVP Complete** | Administrator and family registration workflows operational |
 | Finance | **MVP Complete** | Invoices, payments, billing schedules, fee rules, discount policies, billing runs operational. Export not yet implemented |
 | Your Finance | **Academy accepted · Batch 005D** | Product Architect accepted 16/16 requirements and the Product Owner confirmed 21/21 focused physical checks. Canonical adult debtor access and eligible former Training Member history are complete. Training Member workspace expansion and North Star presentation are separate outstanding MVP requirements. |
+| Shared Family Finance | **Functionally complete · Academy accepted · Batch 005E** | 69/69 targeted physical checks, including R4 26/26. Genuine hosted SumUp Sandbox full settlement across part and final receipts passed. Batch 008 retains wider provider assurance. [Closure handover](../development/DEVELOPMENT_HANDOVER_2026-12-07-BATCH-005E-CLOSURE.md) |
 | Communications | **MVP Complete** | Email sending, scheduling, templates, delivery audit operational. `iexel_manage_communications` capability inconsistency present |
 | Member Portal | **MVP Complete** | All five experience roles operational. Profile switching operational |
 | Executive Dashboard | **MVP Complete** | All widgets and alerts operational. 60-second cache |

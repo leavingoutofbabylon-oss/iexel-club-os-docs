@@ -24,6 +24,7 @@ All portal routes are prefixed `/club-os/`. Routes are registered as WordPress r
 | `^club-os/treasurer/?$` | Treasurer dashboard | Linked Treasurer Person role plus `iexel_view_finance` |
 | `^club-os/your-finance/?$` | Your Finance and authenticated reminder landing | Canonically linked active adult on standalone WordPress. Private, non-cacheable, exact personal debtor only. The active Parent workspace resolves to Family Finance. |
 | `^club-os/training-member/?$` | Limited Training Member entry to Your Finance | Canonically linked adult with an active current Training Membership, or a past Training Membership and owned member-visible invoice history. |
+| `^club-os/parent/finance/?$` | Family Finance and optional `shared_invoice` detail | Standalone, canonically linked adult Parent outside preview. Complete invoice, balance, contributor names and history require current invoice-wide authority. Restricted child charges remain in the authorised summary. |
 | `^club-os/parent/invoices/([0-9]+)/?$` | Existing member invoice detail and payment return | Fresh account and exact recorded debtor. Uses the active workspace for navigation and return framing. |
 | `^club-os/finance/(invoices(?:/(?:new|bulk))?|payments|outstanding|billing-schedules|fee-rules|discount-policies|billing-runs|reports)?/?$` | Treasurer Finance workspace | Treasurer entitlement plus granular Finance capability |
 | `^club-os/teams/([0-9]+)/?$` | Team workspace | `can_view_team`; mutations require `can_manage_team` |
@@ -41,6 +42,10 @@ All portal routes are prefixed `/club-os/`. Routes are registered as WordPress r
 | `^club-os/events/([0-9]+)/edit/?$` | Event edit | `can_manage_team` |
 
 ---
+
+### Academy-accepted member payment entry points — 7 December 2026
+
+Use the existing personal invoice route for the recorded debtor. Shared invoice returns use Family Finance and recheck the current grant. An authenticated, invoice-bound checkout submits `iexel_parent_finance_pay_online` through WordPress admin-post. Grant updates and recipient relinquishment use `iexel_family_finance_share` and `iexel_family_finance_relinquish` with their existing nonce, scope and permission checks. Receipt wording uses verified checkout evidence. The browser return cannot determine the payer. Treasurer payment lists and invoice and payment detail continue to use existing Finance capabilities. [Batch 005E closure](../development/DEVELOPMENT_HANDOVER_2026-12-07-BATCH-005E-CLOSURE.md)
 
 ## Finance Sub-sections
 

@@ -11,6 +11,28 @@ The Finance module provides invoice management, payment recording, billing sched
 
 ---
 
+## Member Finance and accounting direction — 6 December 2026
+
+Your Finance and Parent Family Finance read amounts for the signed-in canonical adult as recorded debtor. The accepted shared invoice detail and payment initiation verify the exact debtor independently. Guardian links, line beneficiary attribution and responsible billing contacts serve different purposes. Issued history retains its recorded debtor when a billing contact changes.
+
+Batch 005E adds explicit, prospective child sharing and exact consent for eligible mixed invoices. Eligible Guardians with full invoice-wide payment authority may pay all or part of the outstanding amount. The recorded debtor, allocation and credit ownership remain canonical. [Academy closure](../development/DEVELOPMENT_HANDOVER_2026-12-07-BATCH-005E-CLOSURE.md)
+
+The Product Owner set full Finance and Accounting as a post-MVP priority. Reuse operational billing and payment records as source facts. Approve accounting boundaries, integrations, data migration, reconciliation, financial governance and restricted funding independently before implementation. Native bookkeeping requires a deliberate chart-of-accounts, journal and period design. Standalone per-club installation, the normal ZIP update path, Academy release validation, same-database recovery and separate IEXEL FC production approval remain the delivery architecture. [Commercial strategy and flagship release process](../development/YOUR_CLUB_OS_COMMERCIAL_VISION_AND_GROWTH_STRATEGY_FINANCE_ADDENDUM_2026-12-06.md)
+
+### Personal member Finance presentation
+
+Family Finance and Your Finance are member-facing views of the signed-in member's own or expressly shared financial records. Their content uses the established Parent personal Finance palette and card hierarchy, including the club-configured accent, readable totals and table entries, semantic status and payment messages, and a selectable payment reference with a contrasting foreground. Apply the presentation at the personal component boundary. Viewing as Coach, Player, Training Member, Secretary, Treasurer, Welfare, Committee or Club Admin keeps the current workspace navigation and uses the same personal Finance components where the session is authorised.
+
+Treasurer invoice management, billing schedules and runs, membership reviews, payments and reconciliation use the Master Developer Guide's established operational Finance hierarchy. Styling follows the purpose of the component. The surrounding workspace does not determine the palette of a personal invoice or confer access to one.
+
+### Verified invoice payment attribution — 7 December 2026
+
+For a successful authenticated online invoice payment, Club OS identifies the member who made the payment from the canonical Person recorded in the server-side checkout reservation. The projection requires the exact invoice and a provider-verified attempt linked to the canonical receipt. The authenticated viewer’s Person ID determines “you”. The recorded invoice debtor, billing contact, accounting and credit ownership, payment allocation and administrative recording actor keep their existing meanings. Attribution describes the Club OS account used. The payment provider handles the payment instrument.
+
+Use the classification retained when the payment was applied. A part payment reduces an outstanding balance, a full payment settles the liability without earlier contributions, and a final payment settles the remainder after earlier contributions. Keep the original classifications in payment history. “Total Payments Received” means active amounts applied to that invoice, excluding unrelated credit and club adjustments. The latest individual payment is a separate statement and is suppressed when a later correction changed the financial position. Use neutral wording where the verified member or original classification cannot be established. Historical identity cannot be inferred from contact or relationship data, browser return context or ledger ownership.
+
+Show contributor names only after invoice-wide member access or existing operational Finance access has been authorised. Restricted child-attributed views receive no invoice-wide payment history, contributor names or amounts. In authorised operational views, identify the recorded billing contact separately from the payer when the two people differ. Preserve receipt references, allocations and the original audit events. [R4 acceptance and recovery](../development/DEVELOPMENT_HANDOVER_2026-12-07-BATCH-005E-R4.md)
+
 ## Domain Entities
 
 | Entity | Class | Table |
