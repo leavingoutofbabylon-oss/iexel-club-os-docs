@@ -12,13 +12,22 @@ Batch 005E Shared Family Finance is functionally complete and installed on Acade
 Batch 005F Membership Billing Assurance is functionally complete and Academy accepted, with **28/28** targeted physical checks. No further significant Finance feature work is required before MVP. [005F closure](development/DEVELOPMENT_HANDOVER_2026-12-07-BATCH-005F-CLOSURE.md)
 
 - [x] **AGE-ELIG-001.** Functionally closed and Academy accepted, with **18/18** focused checks. Batch 008 retains the read-only historical eligibility assessment. [Closure handover](development/DEVELOPMENT_HANDOVER_2026-12-07-AGE-ELIG-001-CLOSURE.md)
-- [ ] **PLAYER-DEVELOPMENT-CONTENT-CORRECTIONS-001.** Next controlled checkpoint for the remaining essential Player Development corrections from the approved audit register.
-- [ ] **Batch 006.** Focused physical Web Push assurance for both transition directions and new entrants into both membership types.
-- [ ] **Batch 007.** Essential VIS-ADD-001 through VIS-ADD-005. Coordinate the Finance findings with Antigravity WP-03/WP-04 and the Target Team select with shared form-control corrections.
 
-MEDIA-001 Match Media Lite is a conditional proposal for discovery and separate approval. Full Finance and Accounting, including Grants & Funding, remains the approved post-MVP priority. [Commercial strategy addendum](development/YOUR_CLUB_OS_COMMERCIAL_VISION_AND_GROWTH_STRATEGY_FINANCE_ADDENDUM_2026-12-06.md)
+### Remaining MVP sequence
 
-Batch 008 retains provider lifecycle, security, safeguarding, read-only historical eligibility assessment, commercial media and production release gates. All 13 wider integrated physical cases and physical Web Push assurance remain open. December billing remains intact. The next scheduled generation is 1 January 2027. Automated Academy billing stays paused. [Development Backlog](development/CLUB_OS_DEVELOPMENT_BACKLOG.md)
+1. **PLAYER-DEVELOPMENT-CONTENT-CORRECTIONS-001** is functionally closed and Academy accepted, with **27/27** focused physical checks and no additional defects. Qualified goalkeeper-content review remains a separate gate. [Closure handover](development/DEVELOPMENT_HANDOVER_2026-12-07-PLAYER-DEVELOPMENT-CONTENT-CORRECTIONS-001-CLOSURE.md)
+2. **Committee data accuracy and Welfare safeguarding discovery.** Reconcile canonical details, roles, visibility and safeguarding requirements before seeking any implementation authority.
+3. **Batch 006.** Notifications, accounts and Training Member experience, including physical Web Push delivery for both transition directions and new entrants into both membership types.
+4. **Conditional MEDIA-001 Match Media Lite.** Requires separate approval, safeguarding feasibility and release capacity.
+5. **Batch 007.** Visual, accessibility and usability corrections, including VIS-ADD-001 through VIS-ADD-005, Welfare pagination and spacing regression checks, Welfare emergency click-to-call, authorised WordPress Admin People search and filtering, and MVP-FEEDBACK-001. Preserve Antigravity visual work packages, UX language and personalisation. Confirm feedback authority at the implementation checkpoint.
+6. **Batch 008.** Integrated acceptance, full Antigravity browser testing using synthetic Academy accounts, and release assurance. Record pass, fail, blocked and not tested per scenario. Retain all 13 wider physical cases, device and provider lifecycle gates, read-only historical eligibility assessment, identity integrity, security, safeguarding and commercial media obligations. Automated Academy billing stays paused with December billing intact and the next generation scheduled for 1 January 2027.
+7. **Separately authorised IEXEL FC flagship launch.** Prepare role-specific quick starts, a controlled initial pilot of 30+ real members, and a feedback loop for members and volunteers.
+
+Target completion is Sunday 13 December 2026 or earlier, subject to acceptance and release authority. [Development Backlog](development/CLUB_OS_DEVELOPMENT_BACKLOG.md)
+
+Finance & Accounting remains the first major post-MVP expansion, including Grants & Funding and FIN-POST-001 through FIN-POST-008. Retain the full deferred backlog and commercial strategy alongside guided first visits, searchable how-to guidance, club setup and import wizards, workflow improvement and media expansion. [Commercial strategy addendum](development/YOUR_CLUB_OS_COMMERCIAL_VISION_AND_GROWTH_STRATEGY_FINANCE_ADDENDUM_2026-12-06.md)
+
+**Football Development after MVP.** The Product Owner considers the current experience useful and sufficiently engaging for MVP. Proposed `FOOTBALL-DEVELOPMENT-EXPERIENCE-002` would connect lessons, practices, objectives and progress with less scrolling and fewer navigation steps. Explore bite-sized lessons, clearer diagrams, intuitive progression, interactive flipbooks, tactical scenarios and approved coaching videos and performance media, with accessible conventional navigation throughout. Flagship Player, Parent and Coach feedback informs discovery. Preserve progressive practice expansion, age suitability, safeguarding, educational accuracy, provenance and specialist review. Implementation requires separate approval. [Living backlog](development/CLUB_OS_DEVELOPMENT_BACKLOG.md)
 
 The MVP goal is a stable Club OS that supports the club's routine football and administrative work without fragmented systems.
 
