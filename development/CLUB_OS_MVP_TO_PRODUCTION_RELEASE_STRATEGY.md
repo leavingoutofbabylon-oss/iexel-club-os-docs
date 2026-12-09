@@ -1,5 +1,12 @@
 # Club OS MVP to Production Release Strategy
 
+## Batch 006 Academy scope decision — 9 December 2026
+
+Batch 006 is functionally closed and Academy accepted at R5. The original R4 physical result was 35/37. R5 passed 33/33 and completed the outstanding R4 requirements, bringing cumulative R4 acceptance to 37/37. Hosted private attachment activation and six physical cases are deferred to post-MVP by the Product Owner. Batch 007 is next after separate implementation authority. [Batch 006 closure](DEVELOPMENT_HANDOVER_2026-12-09-BATCH-006-CLOSURE.md)
+
+Hosted confidential attachment activation remains post-MVP. Keep fail-closed storage and authenticated media controls, the prepared inert Academy setup pack and all verification and recovery evidence. DEPLOY-SETUP-001 within SETUP-UX-001 retains automatic provisioning first, guided pack, assisted setup and optional future managed hosting. DEPLOY-ENV-001 remains a separate pre-production inventory and documentation requirement. Production approval, all 13 integrated cases and other Batch 008 gates remain separate.
+
+
 
 ## Supported MVP deployment boundary — 6 December 2026
 

@@ -1,5 +1,12 @@
 # IEXEL Club OS Experience Review and Roadmap
 
+## Batch 006 closure and Batch 007 continuity — 9 December 2026
+
+Batch 006 is functionally closed and Academy accepted at R5. The original R4 physical result was 35/37. R5 passed 33/33 and completed the outstanding R4 requirements, bringing cumulative R4 acceptance to 37/37. Hosted private attachment activation and six physical cases are deferred to post-MVP by the Product Owner. Batch 007 is next after separate implementation authority. [Batch 006 closure](DEVELOPMENT_HANDOVER_2026-12-09-BATCH-006-CLOSURE.md)
+
+Batch 007 covers North Star visual polish and workspace completeness. Verify canonical Events access for Treasurer-only and Welfare-only members, and reuse the Committee cancelled-card reference across eligible Events, including Team Hub. Keep the existing Visual Engineering work packages, VIS-ADD-001–005, role-specific actions and the approval status of feedback proposals.
+
+
 ## Accelerated Batch 004 closure checkpoint — 4 December 2026
 
 Batch 004 is Academy accepted and closed. See the [Batch 004 closure handover](DEVELOPMENT_HANDOVER_2026-12-04-BATCH-004-CLOSURE.md) and the [living backlog](CLUB_OS_DEVELOPMENT_BACKLOG.md) for the verified checkpoint, retained obligations and Finance planning gate.

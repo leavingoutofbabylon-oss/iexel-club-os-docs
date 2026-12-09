@@ -13,6 +13,11 @@ This document remains the authoritative source for Club OS architecture.
 
 # Master Developer Guide
 
+## Batch 006 acceptance checkpoint — 9 December 2026
+
+Batch 006 is functionally closed and Academy accepted at R5. The original R4 physical result was 35/37. R5 passed 33/33 and completed the outstanding R4 requirements, bringing cumulative R4 acceptance to 37/37. Hosted private attachment activation and six physical cases are deferred to post-MVP by the Product Owner. Batch 007 is next after separate implementation authority. [Batch 006 closure](DEVELOPMENT_HANDOVER_2026-12-09-BATCH-006-CLOSURE.md)
+
+
 ## Accelerated Batch 004 closure checkpoint — 4 December 2026
 
 Batch 004 is Academy accepted and closed. See the [Batch 004 closure handover](DEVELOPMENT_HANDOVER_2026-12-04-BATCH-004-CLOSURE.md) and the [living backlog](CLUB_OS_DEVELOPMENT_BACKLOG.md) for the verified checkpoint, retained obligations and Finance planning gate.
@@ -261,6 +266,21 @@ Visual refinements and advanced features should not delay MVP completion unless 
 # Club OS Engineering Rules
 
 These rules apply to every feature, module and pull request.
+
+### Shared component standard — 8 December 2026
+
+**Build once. Reuse wherever appropriate. Improve centrally.**
+
+1. Inspect the existing shared component library before creating a component.
+2. Prefer shared workspace shells, heroes, cards, avatars, navigation, widgets, forms, notices, buttons and status components.
+3. Use shared design tokens and supported semantic variants.
+4. Document the justification for duplicating a workspace-specific component.
+5. Keep rendering separate from authorisation, safeguarding and business logic.
+6. Pass only authorised data to shared components.
+7. Test every affected consuming workspace.
+8. Check nested components on the light and dark surfaces where they render.
+9. Require North Star compliance in the feature's acceptance criteria and validation.
+10. Preserve accessibility, responsive behaviour and club-specific branding.
 
 ### Architecture
 
