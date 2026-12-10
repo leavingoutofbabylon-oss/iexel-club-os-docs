@@ -5,9 +5,9 @@
 Batch 005E Shared Family Finance is functionally complete and installed on Academy. Targeted physical acceptance is 69/69 and the genuine hosted £72 Sandbox journey passed. [Closure handover](development/DEVELOPMENT_HANDOVER_2026-12-07-BATCH-005E-CLOSURE.md)
 
 - [x] `TM-001` Training Member workspace, eligible Events, Priority Alerts and Your Messages delivered in Batch 006. Wider integrated evidence remains at its release gate.
-- [ ] `TM-002` Training Member North Star presentation. Proposed Batch 007.
+- [x] `TM-002` Training Member North Star presentation and navigation refinements delivered in Academy-accepted Batch 007 R5.4. Batch 008 integrated gates remain open.
 
-- [ ] UX-LANGUAGE-001 contextual “Your” wording and UX-PERSONALISATION-001 first-name greetings. Approved for Batch 007 Experience Polish. New work follows the language standard immediately.
+- [x] UX-LANGUAGE-001 contextual “Your” wording (`Your`) and UX-PERSONALISATION-001 authoritative first-name greetings delivered in Batch 007. Batch 008 release gates remain open.
 
 Batch 005F Membership Billing Assurance is functionally complete and Academy accepted, with **28/28** targeted physical checks. No further significant Finance feature work is required before MVP. [005F closure](development/DEVELOPMENT_HANDOVER_2026-12-07-BATCH-005F-CLOSURE.md)
 
@@ -19,7 +19,7 @@ Batch 005F Membership Billing Assurance is functionally complete and Academy acc
 2. **Committee accuracy and Welfare safeguarding discovery closed.** The Product Owner confirmed **28/28** focused Academy checks. Welfare People pagination passed. WP-07 emergency contact presentation and spacing follow-up remain open. [Closure handover](development/DEVELOPMENT_HANDOVER_2026-12-07-COMMITTEE-ACCURACY-001-WELFARE-DISCOVERY-CLOSURE.md)
 3. **Batch 006 closed.** Exact R5 is Academy accepted. Hosted private attachment activation is deferred to post-MVP under the Product Owner’s 9 December decision. [Closure handover](development/DEVELOPMENT_HANDOVER_2026-12-09-BATCH-006-CLOSURE.md)
 4. **Conditional MVP options.** Learning Journeys Lite (`FOOTBALL-LEARNING-JOURNEYS-001`) takes priority over optional Think Tank Lite (`COMMITTEE-THINK-TANK-001`) and `MEDIA-001` if capacity requires a choice. Each requires separate discovery and implementation approval. Preserve the applicable content, access, safeguarding, accessibility, media and release gates.
-5. **Batch 007 — North Star Visual Polish and Workspace Completeness.** Next planned after separate authority. Retain Academy visual work packages, VIS-ADD-001–005, Welfare spacing and WP-07, WordPress Admin People search, language and personalisation, with existing feedback and engagement decision gates. Include eligible Treasurer/Welfare Events access and the shared Committee-reference cancelled Event state. [Closure handover](development/DEVELOPMENT_HANDOVER_2026-12-09-BATCH-006-CLOSURE.md)
+5. **Batch 007 closed.** Exact R5.4 is Academy accepted (**14/14**; schema `2026.12.7` / data `2026.10.4`). Outstanding pre-MVP items retained: `FIN-OPENING-001`, `MATCH-QUICK-RESULT-001`, `EVT-REMINDER-001`, League Tables Lite, Match Media Lite, Committee Votes & Football Learning Journeys review, plus Batch 008 (`UX-WORKSPACE-001` multi-device continuity & release assurance). Priority early post-MVP: `EVT-RESPONSES-001`; major post-MVP priority: Full Finance & Accounting. [Closure handover](development/DEVELOPMENT_HANDOVER_2026-12-10-BATCH-007-CLOSURE.md)
 6. **Batch 008.** Integrated acceptance, full Antigravity browser testing using synthetic Academy accounts, and release assurance. Record pass, fail, blocked and not tested per scenario. Retain all 13 wider physical cases, device and provider lifecycle gates, read-only historical eligibility assessment, identity integrity, security, safeguarding and commercial media obligations. Automated Academy billing stays paused with December billing intact and the next generation scheduled for 1 January 2027.
 7. **Separately authorised IEXEL FC flagship launch.** Prepare role-specific quick starts, a controlled initial pilot of 30+ real members, and a feedback loop for members and volunteers.
 

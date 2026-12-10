@@ -36,6 +36,11 @@ Targeted 005C case C01 also confirms same-device Web Push stayed On after replac
 
 All 13 integrated cases remain open. Automated Academy billing remains paused.
 
+## Separate Batch 007 acceptance & notification continuity evidence
+
+**10 December 2026.** Batch 007 is Academy accepted at exact **R5.4** (**14/14**, preserving Your Finance, Family Finance, Shared Family Finance controls, Coach/Parent routing, recurring invitations, confirmed-availability removal notifications, and Event Audience / Add People UX). `UX-WORKSPACE-001` (P2 multi-device workspace continuity observation) is added as an open Batch 008 acceptance requirement. All 13 integrated `005A` cases remain open; automated Academy billing remains paused. [Batch 007 closure](DEVELOPMENT_HANDOVER_2026-12-10-BATCH-007-CLOSURE.md)
+
+
 ## Separate Batch 006 Communications evidence
 
 **9 December 2026.** R4 originally passed 35/37 focused Academy checks. R5 passed 33/33 and brought cumulative R4 requirements to 37/37. Exact announcement Push supports 005A-13 as focused evidence. Full Treasurer/device coverage and all 13 integrated rows remain open. Hosted private attachment activation and its six separate physical cases are deferred to post-MVP by the Product Owner, with secure storage obligations retained. Automated billing stays paused. [Batch 006 closure](DEVELOPMENT_HANDOVER_2026-12-09-BATCH-006-CLOSURE.md)

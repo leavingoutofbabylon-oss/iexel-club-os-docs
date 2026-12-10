@@ -1,5 +1,21 @@
 # IEXEL Club OS Experience Review and Roadmap
 
+## Batch 007 closure & Experience Optimisation roadmap — 10 December 2026
+
+Batch 007 is functionally closed and Academy accepted at exact **R5.4** (**14 passed, 0 failed, 0 blocked, 0 untested**; schema `2026.12.7` / data `2026.10.4`; installed iPhone PWA refresh completed during R5.3). R5.4 resolved the recurring event invitation dispatch failure (`PushPilot::event_delivery_context()` calling non-existent `EventRepository::for_series()`, fixed to `creation_series_ids()`), hardened legacy Service Worker (`notice=0`) multi-capacity tap handling, and prevented revoked Guardian links from falling back to sibling family hints. `UX-WORKSPACE-001` (P2 intermittent multi-device workspace continuity observation) is recorded as an **open Batch 008 acceptance requirement**; `EVT-RESPONSES-001` is consolidated as a priority early post-MVP enhancement. Batch 008 acceptance and production release remain open. [Batch 007 closure](DEVELOPMENT_HANDOVER_2026-12-10-BATCH-007-CLOSURE.md)
+
+### `UX-WORKSPACE-001` — Multi-device Workspace Continuity (Open Batch 008 Gate — P2 Observation)
+
+- **Classification:** P2 intermittent observation, pending reproduction (no runtime change in Batch 007 closure).
+- **Observation:** Immediately post-R5.4 installation while operating a desktop PWA and mobile device simultaneously, Event Audience showed current team and previously removed participants without expected removal controls and Add People navigated to Secretary instead of Coach. Restarting desktop after closing mobile restored normal functionality and all 14/14 R5.4 checks passed. Root cause remains unconfirmed.
+- **Batch 008 Mandatory Coverage:** Simultaneous desktop/mobile sessions; multi-role account operating across different authorised workspaces; independent cross-device continuity; Coach Event Audience & Add People routing; participant controls; notification-driven workspace switching; refresh/relaunch/auth continuity; post-upgrade PWA/SW transitions; fresh server-side authorisation regardless of selected workspace; zero cross-role leakage or unauthorised mutation.
+
+### `EVT-RESPONSES-001` — Unified Team Responses & Bulk Participant Management *(Priority Early Post-MVP Experience Optimisation)*
+
+- **Vision:** *Minimal Administration. Maximum Engagement.* Consolidate separate `Squad Availability` and `Team Responses` into one interactive Coach availability experience inspired by **Tactical Studio**, **Line-up Builder**, **Tactical Centre**, and **Drill Centre** circular player photos, initials fallbacks, and compact selection cards (without adding pitch, formations, tactical positions, or substitute assignments).
+- **Interaction & Layout Direction *(subject to component assessment & Product Architect approval)*:** Organise canonical availability into **Available**, **Awaiting Response**, and **Unavailable** groups with `Seen`/`Not seen`, counts, and expandable row details; default mobile horizontal scroll with optional/desktop expanded grid; tap-to-select + explicit Move/Removal actions + confirmation (never requiring drag-and-drop); immediate truthful persistence feedback; preserve provenance, Guardian oversight, notifications, audit, and `Squad Availability` until full parity acceptance. Start with read-only component & bulk-overwrite assessment.
+
+
 ## Batch 006 closure and Batch 007 continuity — 9 December 2026
 
 Batch 006 is functionally closed and Academy accepted at R5. The original R4 physical result was 35/37. R5 passed 33/33 and completed the outstanding R4 requirements, bringing cumulative R4 acceptance to 37/37. Hosted private attachment activation and six physical cases are deferred to post-MVP by the Product Owner. Batch 007 is next after separate implementation authority. [Batch 006 closure](DEVELOPMENT_HANDOVER_2026-12-09-BATCH-006-CLOSURE.md)

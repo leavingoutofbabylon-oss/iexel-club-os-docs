@@ -13,6 +13,11 @@ This document remains the authoritative source for Club OS architecture.
 
 # Master Developer Guide
 
+## Batch 007 acceptance checkpoint — 10 December 2026
+
+Batch 007 is functionally closed and Academy accepted at exact **R5.4** (**14 passed, 0 failed, 0 blocked, 0 untested**; schema `2026.12.7` / data `2026.10.4`; installed iPhone PWA refresh completed during R5.3). R5.4 resolved the recurring event invitation dispatch failure (`PushPilot::event_delivery_context()` calling non-existent `EventRepository::for_series()`, fixed to `creation_series_ids()`), hardened legacy Service Worker (`notice=0`) multi-capacity tap handling, and prevented revoked Guardian links from falling back to sibling family hints. `UX-WORKSPACE-001` (P2 intermittent multi-device workspace continuity observation) is recorded as an **open Batch 008 acceptance requirement**; `EVT-RESPONSES-001` is consolidated as a priority early post-MVP enhancement. Batch 008 acceptance and production release remain open. [Batch 007 closure](DEVELOPMENT_HANDOVER_2026-12-10-BATCH-007-CLOSURE.md)
+
+
 ## Batch 006 acceptance checkpoint — 9 December 2026
 
 Batch 006 is functionally closed and Academy accepted at R5. The original R4 physical result was 35/37. R5 passed 33/33 and completed the outstanding R4 requirements, bringing cumulative R4 acceptance to 37/37. Hosted private attachment activation and six physical cases are deferred to post-MVP by the Product Owner. Batch 007 is next after separate implementation authority. [Batch 006 closure](DEVELOPMENT_HANDOVER_2026-12-09-BATCH-006-CLOSURE.md)
